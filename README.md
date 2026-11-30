@@ -4,7 +4,10 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=6c75636173&theme=github-compact&hide_border=true&area=true" alt="activity graph" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6c75636173/6c75636173/output/github-snake-dark.svg"/>
+    <img alt="contributions" src="https://raw.githubusercontent.com/6c75636173/6c75636173/output/github-snake.svg" width="100%"/>
+  </picture>
 </p>
 
 ---
