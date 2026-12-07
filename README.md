@@ -31,13 +31,16 @@ Développeur orienté web, data et scripting. Je conçois des applications web, 
 
 ---
 
+
+---
+
 ### Statistiques
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=6c75636173&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="stats" width="48%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=6c75636173&theme=github_dark&hide_border=true" alt="streak" width="48%"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=6c75636173&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" width="48%"/>
+  <img src="https://streak-stats.demolab.com/?user=6c75636173&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" width="48%"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=6c75636173&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="top langs"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=6c75636173&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top Languages"/>
 </p>
