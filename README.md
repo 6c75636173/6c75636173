@@ -4,23 +4,16 @@
   <img src="https://img.shields.io/github/followers/6c75636173?style=flat-square&color=64748b" alt="Followers"/>
 </p>
 
-<h1 align="center">6c75636173</h1>
+
+## Contributions
 
 <p align="center">
-  <strong>Développeur Web · Applicatif · Scripting · Data</strong>
-</p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6c75636173/6c75636173/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6c75636173/6c75636173/output/github-snake.svg"/>
+    <img alt="Animation du graphique de contributions GitHub" src="https://raw.githubusercontent.com/6c75636173/6c75636173/output/github-snake.svg" width="100%"/>
+  </picture>
 
-<p align="center">
-  Développement d'applications, automatisation et exploration de nouvelles technologies.
-</p>
-
-<p align="center">
-  <a href="https://github.com/6c75636173">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Développement-64748b?style=flat-square" alt="Focus développement"/>
-  <img src="https://img.shields.io/badge/Statut-En%20apprentissage-64748b?style=flat-square" alt="En apprentissage"/>
-</p>
 
 ---
 
@@ -84,14 +77,7 @@ Projet actuellement en développement, avec pour objectif de concevoir une appli
 
 ---
 
-## Contributions
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6c75636173/6c75636173/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6c75636173/6c75636173/output/github-snake.svg"/>
-    <img alt="Animation du graphique de contributions GitHub" src="https://raw.githubusercontent.com/6c75636173/6c75636173/output/github-snake.svg" width="100%"/>
-  </picture>
 </p>
 
 ---
