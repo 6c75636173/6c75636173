@@ -15,20 +15,10 @@
   </picture>
 
 
----
-
 ## À propos
 
-Développeur passionné par la programmation, je m'intéresse particulièrement au développement web, aux applications mobiles, au scripting et à la manipulation de données.
+Créateur débutant passionné par la programmation, je m'intéresse particulièrement au développement web, aux applications mobiles, au scripting et à la manipulation de données le tout grçace a l'aide de l'ia.
 
-J'aime concevoir des projets concrets, expérimenter de nouvelles technologies et améliorer continuellement mes compétences.
-
-- **Projet actuel :** développement d'un lecteur de musique Android en Kotlin (`Simple_Android_Music_Reader`).
-- **Développement web :** interfaces front-end et bases en ASP.NET MVC.
-- **Scripting :** scripts et mods en Lua, bots Discord en Python.
-- **Data & IA :** exploration de la Data Science et du Machine Learning.
-
----
 
 ## Stack technique
 
@@ -49,18 +39,6 @@ J'aime concevoir des projets concrets, expérimenter de nouvelles technologies e
 <p align="left">
   <img src="https://skillicons.dev/icons?i=mysql,git,vscode,github&theme=dark" alt="Outils et bases de données"/>
 </p>
-
----
-
-## Projets
-
-### Simple Android Music Reader
-
-**Lecteur musical Android développé en Kotlin.**
-
-Projet actuellement en développement, avec pour objectif de concevoir une application mobile dédiée à la lecture musicale.
-
-**Technologies :** Kotlin · Android
 
 ---
 
