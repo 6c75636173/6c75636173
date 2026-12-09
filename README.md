@@ -65,13 +65,3 @@ Créateur débutant passionné par la programmation, je m'intéresse particuliè
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=6c75636173&layout=compact&theme=github_dark&hide_border=true&langs_count=8" height="165" alt="Langages les plus utilisés"/>
 </p>
 
----
-
-
-</p>
-
----
-
-<p align="center">
-  <sub>Conçu avec passion et beaucoup de code.</sub>
-</p>
