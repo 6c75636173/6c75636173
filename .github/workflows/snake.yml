@@ -22,6 +22,8 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake-or.svg?color_snake=#e0261b&color_dots=#ebedf0,#f6dc9a,#e9b949,#c98a1b,#8a560c
+            dist/github-snake-or-dark.svg?color_snake=#ff3b2b&color_dots=#1a1a1a,#5a3a08,#8f5f10,#d0921f,#ffc94d
 
       - name: Publish Snake
         uses: crazy-max/ghaction-github-pages@v3.1.0
